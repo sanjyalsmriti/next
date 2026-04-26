@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5ebd8;
+  --foreground: #2a140f;
+  --cream: #f6eedf;
+  --cream-strong: #efe0c4;
+  --wine: #86161e;
+  --wine-deep: #5f0e16;
+  --gold: #d8b46a;
+  --shadow: 0 24px 60px rgba(68, 27, 17, 0.18);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.55), transparent 30%),
+    radial-gradient(circle at top right, rgba(216, 180, 106, 0.12), transparent 24%),
+    linear-gradient(180deg, #f9f0e1 0%, #f2e2c7 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(134, 22, 30, 0.18);
+}
+
+.heading-font {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+.page-shell {
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(134, 22, 30, 0.08), transparent 14%),
+    radial-gradient(circle at 92% 8%, rgba(134, 22, 30, 0.08), transparent 12%),
+    radial-gradient(circle at 15% 78%, rgba(216, 180, 106, 0.18), transparent 18%),
+    radial-gradient(circle at 90% 60%, rgba(216, 180, 106, 0.12), transparent 14%);
+}
+
+.card-shadow {
+  box-shadow: var(--shadow);
+}
+
+.hero-panel {
+  background-image:
+    linear-gradient(135deg, rgba(18, 28, 54, 0.2), rgba(8, 12, 22, 0.55)),
+    url("https://everestrestaurant.at/wp-content/uploads/2020/03/IMG-20200304-WA0036.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.pattern-overlay {
+  background-image:
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px),
+    radial-gradient(circle at center, rgba(134, 22, 30, 0.12) 0 1px, transparent 1px);
+  background-size: 28px 28px, 44px 44px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), transparent 90%);
+}
+
+.curve-top {
+  clip-path: ellipse(120% 100% at 50% 0%);
+}
+
+.curve-bottom {
+  clip-path: ellipse(120% 100% at 50% 100%);
+}
+
+.soft-border {
+  border: 1px solid rgba(134, 22, 30, 0.12);
+}
